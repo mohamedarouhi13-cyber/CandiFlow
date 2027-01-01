@@ -85,5 +85,3 @@ La page d’accueil apparaît dans un espace neuf. Cliquer sur le nom CandiFlow 
 Ouvrir http://127.0.0.1:4174/ puis Paramètres → Accès hors ligne. Attendre la confirmation de mise en cache avant de couper la connexion. Les ports 4174 et 5174 ont chacun leur propre stockage. Pour transférer des données privées, utiliser la sauvegarde JSON en lieu sûr. Ouvrir les fichiers HTML directement depuis le disque ne lance pas le service worker.
 
 La commande de développement sur le port 5174 conserve le rechargement à chaud sans service worker. Pour prendre en compte une nouvelle version hors ligne, fermer les autres onglets de la prévisualisation et rouvrir le site. Les permissions de notification, les liens externes et le téléchargement initial du modèle IA dépendent du navigateur et du réseau.
-
-[Guide du code en darija](docs/guide-darija.md)
