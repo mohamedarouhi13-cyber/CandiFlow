@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/ocr/
+.env
+.env.*
+!.env.example
+*.log
+CandiFlow-*.json
+*.xlsx
+*.ics
